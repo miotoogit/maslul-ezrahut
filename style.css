@@ -5,3 +5,17 @@ html[data-theme=dark]{--bg:#14211f;--card:#1c2c28;--ink:#eff7f1;--sub:#b8c7bd;--
 @media(max-width:640px){main{padding:22px 15px 24px}.hero{grid-template-columns:1fr;gap:15px;padding:22px 19px;min-height:0}.hero h1{font-size:2.12rem;line-height:1.2}.hero-art{min-height:150px;max-height:170px}.hero-art svg{max-height:157px;max-width:250px}.hero p{margin-bottom:18px}.hero-art small{font-size:10px}.hero .buttonrow{gap:7px}.hero .buttonrow button{padding:10px 12px;flex:1;font-size:.89rem}.statgrid{gap:6px;margin-top:12px}.statcard{padding:10px 8px}.statcard strong{font-size:23px}.statcard span{font-size:11px}.cards,.topic-grid,.split{grid-template-columns:1fr;gap:10px}.wide{grid-column:auto}.path-card{padding:13px;grid-template-columns:48px 1fr auto;gap:10px;min-height:82px}.path-icon{height:45px;width:45px;font-size:23px}.path-card p{font-size:.82rem}.path-card h3{font-size:1.02rem}.section-head{margin:23px 0 12px}.section-head h2{font-size:1.25rem}.question{padding:19px 15px}.practice-header{margin-bottom:12px;gap:7px}.question .q-meta{margin-bottom:13px}.q-title{font-size:1.29rem}.choice{padding:13px 11px;font-size:.95rem;gap:10px}.choice .letter{flex-basis:26px;width:26px;height:26px}.pagehead{margin-bottom:16px}.case{padding:12px;line-height:1.75}.table th,.table td{font-size:.78rem;padding:9px 3px}.settings-panel{padding:17px}.summarylarge{padding:25px 15px}.dialog{padding:21px}.brand{font-size:17px}.brandmark{width:34px;height:34px}.header-inner{gap:6px;padding:10px 13px}.header-actions .icon-button{min-width:36px;min-height:36px;padding:4px}.buttonrow .primary,.buttonrow .secondary{padding:10px 14px}.question .buttonrow button{flex:1}.topic-head{align-items:start}.pill{font-size:11px;white-space:nowrap}.desktop-only{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 .secondary.active{border-color:var(--green);background:var(--mint);color:var(--green)}.pagehead,.case,.prompt,.choice span,.question,.model,.path-card,.topic,.settings-panel,.historyitem{overflow-wrap:anywhere;min-width:0}.topic-head>.primary{flex-shrink:0}.topic-head p{margin:4px 0}.buttonrow .linkbtn{min-height:36px;padding:5px 2px}.buttonrow .linkbtn:hover{text-decoration:underline}
+
+/* Compact difficulty control, with text labels rather than color alone. */
+.header-actions .icon-button svg{width:21px;height:21px;display:block}
+.difficulty-filter{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 16px}
+.difficulty-filter>.tiny{font-weight:700;white-space:nowrap}
+.difficulty-options{display:flex;gap:5px;flex-wrap:wrap}
+.difficulty-options .chip{min-width:56px;padding:4px 12px}
+.difficulty-badge{display:inline-flex;align-items:center;padding:2px 8px;min-height:23px;border:1px solid var(--line);border-radius:8px;font-size:12px;line-height:1.2;white-space:nowrap;vertical-align:middle;font-weight:700;color:var(--sub);background:var(--card)}
+.difficulty-badge[data-difficulty=easy]{color:var(--green)}
+.difficulty-badge[data-difficulty=medium]{color:var(--amber)}
+.difficulty-badge[data-difficulty=hard]{color:var(--red)}
+.filter-count{margin:-4px 0 12px}
+.empty-state{margin-top:14px}
+@media(max-width:380px){.header-inner{padding:10px 8px}.header-actions{gap:4px}.header-actions .icon-button{min-width:33px;min-height:35px;font-size:17px}.brand{font-size:16px;gap:6px}.brandmark{width:32px;height:32px}.difficulty-filter{gap:6px}.difficulty-options{gap:4px}.difficulty-options .chip{min-width:48px;padding:4px 9px}.difficulty-badge{font-size:11px;padding:2px 6px}}
